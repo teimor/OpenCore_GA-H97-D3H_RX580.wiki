@@ -1,6 +1,6 @@
 Welcome to the OpenCore_GA-H97-D3H_RX580 wiki!
 
-Currently using it for saving random information the setup.
+Currently using it for saving random information that relevant for OpenCore & Hackintosh.
 
 ### How to know OpenCore version
 
